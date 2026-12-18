@@ -33,11 +33,12 @@ inventory-management/
    g++ -std=c++17 -Wall -Wextra src/main.cpp src/inventory.cpp -o inventory.exe
    ```
 
-3. Run it:
+3. Run the program:
 
    ```powershell
    .\inventory.exe
    ```
+   
 ## Notes:
 
 - The program will create `inventory.tsv` in the current folder when it saves the data
